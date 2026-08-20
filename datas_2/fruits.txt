@@ -1,0 +1,4 @@
+apple	apple	apple	banana	banana	orange	mango	orange	orange	orange
+apple	apple	apple	banana	banana	orange	mango	orange	orange	orange
+apple	apple	apple	banana	banana	orange	mango	orange	orange	orange
+apple	apple	apple	banana	banana	orange	mango	orange	orange	orange

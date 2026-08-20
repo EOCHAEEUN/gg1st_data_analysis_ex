@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_cc4190678680033f142397523babf87a {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_cc4190678680033f142397523babf87a" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_cc4190678680033f142397523babf87a = L.map(
+                "map_cc4190678680033f142397523babf87a",
+                {
+                    center: [37.503, 126.786],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 12,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_a7d09de9e1bda8d3fca866f2fa7272a0 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_a7d09de9e1bda8d3fca866f2fa7272a0.addTo(map_cc4190678680033f142397523babf87a);
+        
+    
+            var circle_marker_d5ca71f99da8d2720c5ade0372780c49 = L.circleMarker(
+                [37.49381915926676, 126.78210155147858],
+                {"bubblingMouseEvents": true, "color": "#333333", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fc8d59", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.730142433410676, "stroke": true, "weight": 1}
+            ).addTo(map_cc4190678680033f142397523babf87a);
+        
+    
+            circle_marker_d5ca71f99da8d2720c5ade0372780c49.bindTooltip(
+                `<div>
+                     <b>심곡1동</b><br>현재 학령(10~19세): 732명<br>미래 학령(0~9세): 422명<br>절벽지수: <b>0.58</b>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bf391b3a9a545274ec18d49f2d489fd1 = L.circleMarker(
+                [37.48661502407955, 126.7867407085603],
+                {"bubblingMouseEvents": true, "color": "#333333", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fee08b", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.246211251235321, "stroke": true, "weight": 1}
+            ).addTo(map_cc4190678680033f142397523babf87a);
+        
+    
+            circle_marker_bf391b3a9a545274ec18d49f2d489fd1.bindTooltip(
+                `<div>
+                     <b>심곡2동</b><br>현재 학령(10~19세): 833명<br>미래 학령(0~9세): 718명<br>절벽지수: <b>0.86</b>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d050ee2b479f4db9f9b5a6b11dda835e = L.circleMarker(
+                [37.48970334519823, 126.77451569209227],
+                {"bubblingMouseEvents": true, "color": "#333333", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fc8d59", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.4942154563451435, "stroke": true, "weight": 1}
+            ).addTo(map_cc4190678680033f142397523babf87a);
+        
+    
+            circle_marker_d050ee2b479f4db9f9b5a6b11dda835e.bindTooltip(
+                `<div>
+                     <b>심곡3동</b><br>현재 학령(10~19세): 688명<br>미래 학령(0~9세): 370명<br>절벽지수: <b>0.54</b>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_54136a1e3b1f33e9d34cb016b5769540 = L.circleMarker(
+                [37.496550883751965, 126.79506305491039],
+                {"bubblingMouseEvents": true, "color": "#333333", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fc8d59", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.94269293788875, "stroke": true, "weight": 1}
+            ).addTo(map_cc4190678680033f142397523babf87a);
+        
+    
+            circle_marker_54136a1e3b1f33e9d34cb016b5769540.bindTooltip(
+                `<div>
+                     <b>원미1동</b><br>현재 학령(10~19세): 1,211명<br>미래 학령(0~9세): 693명<br>절벽지수: <b>0.57</b>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b99dc466e2299539cb36d909766c1298 = L.circleMarker(
+                [37.489347893924645, 126.79163505347817],
+                {"bubblingMouseEvents": true, "color": "#333333", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fc8d59", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.703696435835865, "stroke": true, "weight": 1}
+            ).addTo(map_cc4190678680033f142397523babf87a);
+        
+    
+            circle_marker_b99dc466e2299539cb36d909766c1298.bindTooltip(
+                `<div>
+                     <b>원미2동</b><br>현재 학령(10~19세): 727명<br>미래 학령(0~9세): 383명<br>절벽지수: <b>0.53</b>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_804edbc40f7211ef0c98a0e83ca2571c = L.circleMarker(
+                [37.48630490257886, 126.79509023176449],
+                {"bubblingMouseEvents": true, "color": "#333333", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d73027", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.589250972631146, "stroke": true, "weight": 1}
+            ).addTo(map_cc4190678680033f142397523babf87a);
+        
+    
+            circle_marker_804edbc40f7211ef0c98a0e83ca2571c.bindTooltip(
+                `<div>
+                     <b>소사동</b><br>현재 학령(10~19세): 258명<br>미래 학령(0~9세): 111명<br>절벽지수: <b>0.43</b>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_75abd0c0e3203ed3c52946fa574c5506 = L.circleMarker(
+                [37.49332447676895, 126.80917238913953],
+                {"bubblingMouseEvents": true, "color": "#333333", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fc8d59", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.321366781821967, "stroke": true, "weight": 1}
+            ).addTo(map_cc4190678680033f142397523babf87a);
+        
+    
+            circle_marker_75abd0c0e3203ed3c52946fa574c5506.bindTooltip(
+                `<div>
+                     <b>역곡1동</b><br>현재 학령(10~19세): 1,305명<br>미래 학령(0~9세): 656명<br>절벽지수: <b>0.5</b>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_fe4000e431888629c0fc976cb5dcbfbe = L.circleMarker(
+                [37.48840194247453, 126.80168778172877],
+                {"bubblingMouseEvents": true, "color": "#333333", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d73027", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.90155625780769, "stroke": true, "weight": 1}
+            ).addTo(map_cc4190678680033f142397523babf87a);
+        
+    
+            circle_marker_fe4000e431888629c0fc976cb5dcbfbe.bindTooltip(
+                `<div>
+                     <b>역곡2동</b><br>현재 학령(10~19세): 1,201명<br>미래 학령(0~9세): 580명<br>절벽지수: <b>0.48</b>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5abb14e63e276caa9a705eba4cd3f673 = L.circleMarker(
+                [37.500823112573094, 126.80293676278173],
+                {"bubblingMouseEvents": true, "color": "#333333", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fc8d59", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.354395152693398, "stroke": true, "weight": 1}
+            ).addTo(map_cc4190678680033f142397523babf87a);
+        
+    
+            circle_marker_5abb14e63e276caa9a705eba4cd3f673.bindTooltip(
+                `<div>
+                     <b>춘의동</b><br>현재 학령(10~19세): 855명<br>미래 학령(0~9세): 550명<br>절벽지수: <b>0.64</b>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c62039faa266a17c1bd5f276d2a29660 = L.circleMarker(
+                [37.51291671870353, 126.78766976114433],
+                {"bubblingMouseEvents": true, "color": "#333333", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d73027", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.581124685434997, "stroke": true, "weight": 1}
+            ).addTo(map_cc4190678680033f142397523babf87a);
+        
+    
+            circle_marker_c62039faa266a17c1bd5f276d2a29660.bindTooltip(
+                `<div>
+                     <b>도당동</b><br>현재 학령(10~19세): 1,643명<br>미래 학령(0~9세): 743명<br>절벽지수: <b>0.45</b>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2889047a39dd6c20dc5de2ddb5f42502 = L.circleMarker(
+                [37.513298908792706, 126.76966512068098],
+                {"bubblingMouseEvents": true, "color": "#333333", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fee08b", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.310100235936849, "stroke": true, "weight": 1}
+            ).addTo(map_cc4190678680033f142397523babf87a);
+        
+    
+            circle_marker_2889047a39dd6c20dc5de2ddb5f42502.bindTooltip(
+                `<div>
+                     <b>약대동</b><br>현재 학령(10~19세): 1,567명<br>미래 학령(0~9세): 1,106명<br>절벽지수: <b>0.71</b>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9f12802ccb4a579a92cd7ffc98269995 = L.circleMarker(
+                [37.49153127828923, 126.7673426138019],
+                {"bubblingMouseEvents": true, "color": "#333333", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fc8d59", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.700634726224497, "stroke": true, "weight": 1}
+            ).addTo(map_cc4190678680033f142397523babf87a);
+        
+    
+            circle_marker_9f12802ccb4a579a92cd7ffc98269995.bindTooltip(
+                `<div>
+                     <b>중동</b><br>현재 학령(10~19세): 1,976명<br>미래 학령(0~9세): 1,225명<br>절벽지수: <b>0.62</b>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_caad8e974ff4d1386f379f4f5bc5de3c = L.circleMarker(
+                [37.49860824361459, 126.76735500255906],
+                {"bubblingMouseEvents": true, "color": "#333333", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fee08b", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 16.44036843521806, "stroke": true, "weight": 1}
+            ).addTo(map_cc4190678680033f142397523babf87a);
+        
+    
+            circle_marker_caad8e974ff4d1386f379f4f5bc5de3c.bindTooltip(
+                `<div>
+                     <b>중1동</b><br>현재 학령(10~19세): 3,311명<br>미래 학령(0~9세): 2,401명<br>절벽지수: <b>0.73</b>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2d124f4ebd3bbbbb5c5ed2c80be7f420 = L.circleMarker(
+                [37.49548986209922, 126.77474820676338],
+                {"bubblingMouseEvents": true, "color": "#333333", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fc8d59", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 15.145552320798368, "stroke": true, "weight": 1}
+            ).addTo(map_cc4190678680033f142397523babf87a);
+        
+    
+            circle_marker_2d124f4ebd3bbbbb5c5ed2c80be7f420.bindTooltip(
+                `<div>
+                     <b>중2동</b><br>현재 학령(10~19세): 2,810명<br>미래 학령(0~9세): 1,654명<br>절벽지수: <b>0.59</b>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f9362ced3ed7e898c80720300e3c8f7e = L.circleMarker(
+                [37.50769262923746, 126.77308426192832],
+                {"bubblingMouseEvents": true, "color": "#333333", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fee08b", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.595213650116014, "stroke": true, "weight": 1}
+            ).addTo(map_cc4190678680033f142397523babf87a);
+        
+    
+            circle_marker_f9362ced3ed7e898c80720300e3c8f7e.bindTooltip(
+                `<div>
+                     <b>중3동</b><br>현재 학령(10~19세): 1,647명<br>미래 학령(0~9세): 1,128명<br>절벽지수: <b>0.68</b>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_68ba6830abf044a7eefd769999e3d74c = L.circleMarker(
+                [37.51063462210933, 126.76366115009856],
+                {"bubblingMouseEvents": true, "color": "#333333", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fee08b", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.3328474120349, "stroke": true, "weight": 1}
+            ).addTo(map_cc4190678680033f142397523babf87a);
+        
+    
+            circle_marker_68ba6830abf044a7eefd769999e3d74c.bindTooltip(
+                `<div>
+                     <b>중4동</b><br>현재 학령(10~19세): 1,067명<br>미래 학령(0~9세): 806명<br>절벽지수: <b>0.76</b>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_dc63d87ed64d687da1764d290f609959 = L.circleMarker(
+                [37.49144354543415, 126.76149106266044],
+                {"bubblingMouseEvents": true, "color": "#333333", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d73027", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.540495283255266, "stroke": true, "weight": 1}
+            ).addTo(map_cc4190678680033f142397523babf87a);
+        
+    
+            circle_marker_dc63d87ed64d687da1764d290f609959.bindTooltip(
+                `<div>
+                     <b>상동</b><br>현재 학령(10~19세): 1,361명<br>미래 학령(0~9세): 656명<br>절벽지수: <b>0.48</b>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0db850aa6c31f963e012f3633558d8c6 = L.circleMarker(
+                [37.491614024400455, 126.75067612342414],
+                {"bubblingMouseEvents": true, "color": "#333333", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fee08b", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.325516920070282, "stroke": true, "weight": 1}
+            ).addTo(map_cc4190678680033f142397523babf87a);
+        
+    
+            circle_marker_0db850aa6c31f963e012f3633558d8c6.bindTooltip(
+                `<div>
+                     <b>상1동</b><br>현재 학령(10~19세): 1,861명<br>미래 학령(0~9세): 1,423명<br>절벽지수: <b>0.76</b>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_fa858cd83498c6d9bc05104e3ba7dace = L.circleMarker(
+                [37.49833919962456, 126.74691000701354],
+                {"bubblingMouseEvents": true, "color": "#333333", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fee08b", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 16.388149028228558, "stroke": true, "weight": 1}
+            ).addTo(map_cc4190678680033f142397523babf87a);
+        
+    
+            circle_marker_fa858cd83498c6d9bc05104e3ba7dace.bindTooltip(
+                `<div>
+                     <b>상2동</b><br>현재 학령(10~19세): 3,290명<br>미래 학령(0~9세): 2,148명<br>절벽지수: <b>0.65</b>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7eea2244b0277744452264ada33801ae = L.circleMarker(
+                [37.51322015346485, 126.75158749782953],
+                {"bubblingMouseEvents": true, "color": "#333333", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fc8d59", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 16.895839362254307, "stroke": true, "weight": 1}
+            ).addTo(map_cc4190678680033f142397523babf87a);
+        
+    
+            circle_marker_7eea2244b0277744452264ada33801ae.bindTooltip(
+                `<div>
+                     <b>상3동</b><br>현재 학령(10~19세): 3,497명<br>미래 학령(0~9세): 1,992명<br>절벽지수: <b>0.57</b>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_cbe053c1da4c5c1c116a696c2fec3c13 = L.circleMarker(
+                [37.476574755643014, 126.77591527530163],
+                {"bubblingMouseEvents": true, "color": "#333333", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fc8d59", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.4225159845621, "stroke": true, "weight": 1}
+            ).addTo(map_cc4190678680033f142397523babf87a);
+        
+    
+            circle_marker_cbe053c1da4c5c1c116a696c2fec3c13.bindTooltip(
+                `<div>
+                     <b>심곡본1동</b><br>현재 학령(10~19세): 869명<br>미래 학령(0~9세): 504명<br>절벽지수: <b>0.58</b>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_dcb5c12839dd013a943cbccedbe5329c = L.circleMarker(
+                [37.476352750523574, 126.78287346018332],
+                {"bubblingMouseEvents": true, "color": "#333333", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d73027", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.886956423909863, "stroke": true, "weight": 1}
+            ).addTo(map_cc4190678680033f142397523babf87a);
+        
+    
+            circle_marker_dcb5c12839dd013a943cbccedbe5329c.bindTooltip(
+                `<div>
+                     <b>심곡본동</b><br>현재 학령(10~19세): 762명<br>미래 학령(0~9세): 350명<br>절벽지수: <b>0.46</b>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0b26da7bac7878740b4498ae3783cd70 = L.circleMarker(
+                [37.4741368493868, 126.7925285276014],
+                {"bubblingMouseEvents": true, "color": "#333333", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#4575b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.95072451242103, "stroke": true, "weight": 1}
+            ).addTo(map_cc4190678680033f142397523babf87a);
+        
+    
+            circle_marker_0b26da7bac7878740b4498ae3783cd70.bindTooltip(
+                `<div>
+                     <b>소사본동</b><br>현재 학령(10~19세): 1,469명<br>미래 학령(0~9세): 1,498명<br>절벽지수: <b>1.02</b>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_64710004253ca0f0bed1577db1a87802 = L.circleMarker(
+                [37.471806240707544, 126.80247743743932],
+                {"bubblingMouseEvents": true, "color": "#333333", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fc8d59", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 13.443760406878392, "stroke": true, "weight": 1}
+            ).addTo(map_cc4190678680033f142397523babf87a);
+        
+    
+            circle_marker_64710004253ca0f0bed1577db1a87802.bindTooltip(
+                `<div>
+                     <b>소사본1동</b><br>현재 학령(10~19세): 2,214명<br>미래 학령(0~9세): 1,414명<br>절벽지수: <b>0.64</b>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1ea87a7b4e1638068a45e912be8b0f10 = L.circleMarker(
+                [37.46922018807709, 126.80747514674171],
+                {"bubblingMouseEvents": true, "color": "#333333", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fee08b", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 16.21035194571918, "stroke": true, "weight": 1}
+            ).addTo(map_cc4190678680033f142397523babf87a);
+        
+    
+            circle_marker_1ea87a7b4e1638068a45e912be8b0f10.bindTooltip(
+                `<div>
+                     <b>범박동</b><br>현재 학령(10~19세): 3,219명<br>미래 학령(0~9세): 2,911명<br>절벽지수: <b>0.9</b>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_aef5075f6675f38b93cf3c7741751965 = L.circleMarker(
+                [37.46720942325692, 126.82145013378964],
+                {"bubblingMouseEvents": true, "color": "#333333", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fc8d59", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20.34598691814849, "stroke": true, "weight": 1}
+            ).addTo(map_cc4190678680033f142397523babf87a);
+        
+    
+            circle_marker_aef5075f6675f38b93cf3c7741751965.bindTooltip(
+                `<div>
+                     <b>옥길동</b><br>현재 학령(10~19세): 5,071명<br>미래 학령(0~9세): 2,898명<br>절벽지수: <b>0.57</b>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_92eb59dfc5a4a553e317bf8f83e9cde7 = L.circleMarker(
+                [37.477233431045285, 126.8082884323133],
+                {"bubblingMouseEvents": true, "color": "#333333", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fc8d59", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.975480142912051, "stroke": true, "weight": 1}
+            ).addTo(map_cc4190678680033f142397523babf87a);
+        
+    
+            circle_marker_92eb59dfc5a4a553e317bf8f83e9cde7.bindTooltip(
+                `<div>
+                     <b>괴안동</b><br>현재 학령(10~19세): 1,219명<br>미래 학령(0~9세): 734명<br>절벽지수: <b>0.6</b>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1adc8c22884a1b6c30ab4680c0755efe = L.circleMarker(
+                [37.48138980627147, 126.81620060290942],
+                {"bubblingMouseEvents": true, "color": "#333333", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#4575b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.642592588963547, "stroke": true, "weight": 1}
+            ).addTo(map_cc4190678680033f142397523babf87a);
+        
+    
+            circle_marker_1adc8c22884a1b6c30ab4680c0755efe.bindTooltip(
+                `<div>
+                     <b>역곡3동</b><br>현재 학령(10~19세): 1,139명<br>미래 학령(0~9세): 1,157명<br>절벽지수: <b>1.02</b>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_fa215780f64b79e8a3865e02d0225f90 = L.circleMarker(
+                [37.4833793807958, 126.75507572865068],
+                {"bubblingMouseEvents": true, "color": "#333333", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fc8d59", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.97678440702774, "stroke": true, "weight": 1}
+            ).addTo(map_cc4190678680033f142397523babf87a);
+        
+    
+            circle_marker_fa215780f64b79e8a3865e02d0225f90.bindTooltip(
+                `<div>
+                     <b>송내1동</b><br>현재 학령(10~19세): 1,476명<br>미래 학령(0~9세): 939명<br>절벽지수: <b>0.64</b>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ea8a6e5fffe814a27d7f25747a02d346 = L.circleMarker(
+                [37.476965635694526, 126.7685106493287],
+                {"bubblingMouseEvents": true, "color": "#333333", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fc8d59", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.910998317365719, "stroke": true, "weight": 1}
+            ).addTo(map_cc4190678680033f142397523babf87a);
+        
+    
+            circle_marker_ea8a6e5fffe814a27d7f25747a02d346.bindTooltip(
+                `<div>
+                     <b>송내2동</b><br>현재 학령(10~19세): 2,042명<br>미래 학령(0~9세): 1,021명<br>절벽지수: <b>0.5</b>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a2521518481a607b4b5e84358f32b59b = L.circleMarker(
+                [37.51601312258012, 126.81035658188728],
+                {"bubblingMouseEvents": true, "color": "#333333", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fc8d59", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 15.099668870541498, "stroke": true, "weight": 1}
+            ).addTo(map_cc4190678680033f142397523babf87a);
+        
+    
+            circle_marker_a2521518481a607b4b5e84358f32b59b.bindTooltip(
+                `<div>
+                     <b>성곡동</b><br>현재 학령(10~19세): 2,793명<br>미래 학령(0~9세): 1,461명<br>절벽지수: <b>0.52</b>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_51c721067f58f0397d2fdcd8b6eb910b = L.circleMarker(
+                [37.53088057708058, 126.80440720117792],
+                {"bubblingMouseEvents": true, "color": "#333333", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fc8d59", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.987934013159663, "stroke": true, "weight": 1}
+            ).addTo(map_cc4190678680033f142397523babf87a);
+        
+    
+            circle_marker_51c721067f58f0397d2fdcd8b6eb910b.bindTooltip(
+                `<div>
+                     <b>원종1동</b><br>현재 학령(10~19세): 1,479명<br>미래 학령(0~9세): 916명<br>절벽지수: <b>0.62</b>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3025a9bdd6f788fb1870b33284c0d7af = L.circleMarker(
+                [37.52671865639938, 126.7984471193609],
+                {"bubblingMouseEvents": true, "color": "#333333", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d73027", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.06103820666229, "stroke": true, "weight": 1}
+            ).addTo(map_cc4190678680033f142397523babf87a);
+        
+    
+            circle_marker_3025a9bdd6f788fb1870b33284c0d7af.bindTooltip(
+                `<div>
+                     <b>원종2동</b><br>현재 학령(10~19세): 1,240명<br>미래 학령(0~9세): 540명<br>절벽지수: <b>0.44</b>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2406686128a90d1529854c278aa339ac = L.circleMarker(
+                [37.52769314384821, 126.82312764460693],
+                {"bubblingMouseEvents": true, "color": "#333333", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d73027", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.654901745354936, "stroke": true, "weight": 1}
+            ).addTo(map_cc4190678680033f142397523babf87a);
+        
+    
+            circle_marker_2406686128a90d1529854c278aa339ac.bindTooltip(
+                `<div>
+                     <b>고강본동</b><br>현재 학령(10~19세): 1,664명<br>미래 학령(0~9세): 773명<br>절벽지수: <b>0.46</b>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0f9fd776e26438a0e3ad71f44551c88e = L.circleMarker(
+                [37.53135341698482, 126.81135722884916],
+                {"bubblingMouseEvents": true, "color": "#333333", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d73027", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.969328960560773, "stroke": true, "weight": 1}
+            ).addTo(map_cc4190678680033f142397523babf87a);
+        
+    
+            circle_marker_0f9fd776e26438a0e3ad71f44551c88e.bindTooltip(
+                `<div>
+                     <b>고강1동</b><br>현재 학령(10~19세): 778명<br>미래 학령(0~9세): 368명<br>절벽지수: <b>0.47</b>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b02efe11abd95373fa8ca18f11daf3df = L.circleMarker(
+                [37.538307712553255, 126.77917682681401],
+                {"bubblingMouseEvents": true, "color": "#333333", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fc8d59", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.252210667151553, "stroke": true, "weight": 1}
+            ).addTo(map_cc4190678680033f142397523babf87a);
+        
+    
+            circle_marker_b02efe11abd95373fa8ca18f11daf3df.bindTooltip(
+                `<div>
+                     <b>오정동</b><br>현재 학령(10~19세): 1,551명<br>미래 학령(0~9세): 838명<br>절벽지수: <b>0.54</b>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_73950fb74d0696dd2cde0dd8d3cdbfa8 = L.circleMarker(
+                [37.523408237099154, 126.7714714664094],
+                {"bubblingMouseEvents": true, "color": "#333333", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fc8d59", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.714285714285714, "stroke": true, "weight": 1}
+            ).addTo(map_cc4190678680033f142397523babf87a);
+        
+    
+            circle_marker_73950fb74d0696dd2cde0dd8d3cdbfa8.bindTooltip(
+                `<div>
+                     <b>신흥동</b><br>현재 학령(10~19세): 1,156명<br>미래 학령(0~9세): 642명<br>절벽지수: <b>0.56</b>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+</script>
+</html>
